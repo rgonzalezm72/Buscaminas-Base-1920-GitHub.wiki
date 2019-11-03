@@ -3,6 +3,6 @@
 
 **Curso:** 2019/2020
 
-<iframe src="https://drive.google.com/file/d/1AWoQReXJPVVEsA7dmUUJ8a5fcH9PGQ5n/preview" width="640" height="480"></iframe>
+`<iframe src="https://drive.google.com/file/d/1AWoQReXJPVVEsA7dmUUJ8a5fcH9PGQ5n/preview" width="640" height="480"></iframe>`
 
 # Contenidos de la Wiki del buscaminas:
