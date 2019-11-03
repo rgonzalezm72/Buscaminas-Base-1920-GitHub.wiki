@@ -3,6 +3,6 @@
 
 **Curso:** 2019/2020
 
-![](https://drive.google.com/open?id=1AWoQReXJPVVEsA7dmUUJ8a5fcH9PGQ5n)
+![Buscaminas-Base-1920-GitHub](https://drive.google.com/open?id=1AWoQReXJPVVEsA7dmUUJ8a5fcH9PGQ5n)
 
 # Contenidos de la Wiki del buscaminas:
