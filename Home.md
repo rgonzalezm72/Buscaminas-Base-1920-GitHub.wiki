@@ -3,6 +3,6 @@
 
 **Curso:** 2019/2020
 
-![Buscaminas-1920-Captura-01.PNG](https://drive.google.com/drive/u/0/folders/1an0jJHm-kPlyh4iLaYsgIR5-Gwumzpck)
+![Buscaminas-1920-Captura-01.PNG](https://drive.google.com/file/d/1AWoQReXJPVVEsA7dmUUJ8a5fcH9PGQ5n/preview)
 
 # Contenidos de la Wiki del buscaminas:
