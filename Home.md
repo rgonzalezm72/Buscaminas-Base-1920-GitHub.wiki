@@ -6,3 +6,5 @@
 ![Buscaminas-1920-Captura-01](https://drive.google.com/uc?export=view&id=1AWoQReXJPVVEsA7dmUUJ8a5fcH9PGQ5n)
 
 # Contenidos de la Wiki del buscaminas:
+
+* 
