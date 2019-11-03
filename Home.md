@@ -1,0 +1,8 @@
+# Buscaminas de Roberto González Martín
+**Fecha:** 03/11/2019
+
+**Curso:** 2019/2020
+
+![](https://drive.google.com/open?id=1AWoQReXJPVVEsA7dmUUJ8a5fcH9PGQ5n)
+
+# Contenidos de la Wiki del buscaminas:
